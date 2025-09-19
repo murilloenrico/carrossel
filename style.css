@@ -1,0 +1,34 @@
+.carousel-item {
+    height: 400px;
+}
+.imagem {
+    height: 100%;
+}
+
+.carousel{
+    margin:  50px 300px;
+}
+
+@media (max-width:770px){
+    .carousel-item {
+        height: 300px;
+    }
+    .carousel{
+        margin: 0;
+    }
+}
+
+@media (max-width:440px){
+    .carousel-item {
+        height: 200px;
+    }
+    .carousel {
+        margin: 0px;
+    }
+    P{
+        text-align: center;
+    }
+    * {
+        margin: 0 !important;
+    }
+}
